@@ -1,0 +1,174 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #faf8f5;
+    color: #333;
+    font-family: "Yu Gothic",sans-serif;
+    line-height: 1.6;
+}
+
+/*ナビゲーション------------------*/
+#top-nav{
+    background-color: #3b6e46;
+    text-align: center;
+    color: #fff;
+    padding: 30px 0;
+}
+h1{
+    font-size: 2rem;
+}
+#top-nav p{
+    font-size: 0.9rem;
+    padding: 5px 0;
+}
+#top-nav nav{
+    font-size: 0.9rem;
+    padding: 10px 0;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+li a{
+    text-decoration: none;
+    color: #fff;
+}
+
+li a:hover{
+    color: #d8d6d6
+}
+/*---------------------------------*/
+
+main{
+    max-width: 75%;
+    margin: 0 auto;
+    padding: 50px 0;
+}
+
+section{
+    margin: 0 auto;
+    padding-bottom: 75px;
+}
+
+h2{
+    text-decoration: underline rgb(142, 172, 149, 0.8) 2px;
+    text-underline-offset: 10px;
+    text-align: center;
+    color: #3b6e46;
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+}
+
+/*About us------------------------*/
+#about{
+    text-align: center;
+}
+
+#about p{
+    font-size: 0.8rem;
+}
+
+.cafe-photo {
+    width: 65%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.cafe-photo img{
+    width: 100%;
+    border-radius: 4px;
+}
+
+/*menu----------------------------*/
+#menu .content{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.menu-item{
+    box-shadow: 2px 2px 4px 2px #e9e4e4;
+    border-radius: 4px;
+    width: 25%;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.menu-item:hover{
+    box-shadow: 2px 2px 10px 5px #e9e4e4;
+}
+
+.menu-item p{
+    font-size: 0.8rem;
+}
+
+#menu img{
+    width: 100px;
+    border-radius: 4px;
+}
+
+/*contact-------------------------------*/
+#contact form{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: 0 auto;
+}
+
+#contact input{
+    border-radius: 4px;
+    border: 1px solid #d8d6d6;
+    line-height: 1.5;
+    padding: 5px 3px;
+}
+
+#contact label{
+    padding-top: 10px;
+}
+
+#contact input:focus{
+    outline: none;
+}
+
+#contact textarea{
+    min-height: 50px;
+    border-radius: 4px;
+    border: 1px solid #d8d6d6;
+    padding: 5px 3px;
+}
+
+#contact textarea:focus{
+    outline: none;
+}
+
+#contact button{
+    margin: 20px 0;
+    background-color: #3b6e46;
+    color: #fff;
+    border:none;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 5px 0;
+}
+
+#contact button:hover{
+    background-color: #21472a;
+}
+
+/*footer--------------------------------*/
+footer{
+    background-color: #21472a;
+    color: #fff;
+    padding: 20px 0 5px;
+    text-align: center;
+}
